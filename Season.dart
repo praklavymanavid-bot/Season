@@ -27,7 +27,7 @@ class _SeasonCardState extends State<SeasonCard> {
       children: [
         Text(
           "SEASONS",
-          style: TextStyle(fontSize: 24, fontWeight: FontWeight.bold),
+          style: TextStyle(fontSize: 24),
         ),
 
         Row(
@@ -59,3 +59,4 @@ class _SeasonCardState extends State<SeasonCard> {
     );
   }
 }
+
